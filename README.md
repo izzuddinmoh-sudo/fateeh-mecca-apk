@@ -1,1 +1,0 @@
-# fateeh-mecca-apk
